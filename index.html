@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Etch-a-Sketch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Grid Size Slider Section -->
+    <!-- Allows user to adjust grid size from 1x1 to 100x100 -->
+    <div id="slider-container">
+        <label for="grid-slider">Grid Size: <span id="grid-size-display">16</span>x<span id="grid-size-display2">16</span></label>
+        <input type="range" id="grid-slider" min="1" max="100" value="16">
+    </div>
+
+    <!-- Drawing Mode Selector Section -->
+    <!-- Radio buttons to choose between: Color Palette, Random, Rainbow, or Erase -->
+    <div id="mode-selector-container">
+        <label>Drawing Mode:</label>
+        <input type="radio" id="palette-mode" name="draw-mode" value="palette" checked>
+        <label for="palette-mode">Color Palette</label>
+        
+        <input type="radio" id="random-mode" name="draw-mode" value="random">
+        <label for="random-mode">Random</label>
+        
+        <input type="radio" id="rainbow-mode" name="draw-mode" value="rainbow">
+        <label for="rainbow-mode">Rainbow</label>
+
+        <input type="radio" id="eraser-mode" name="draw-mode" value="eraser">
+        <label for="eraser-mode">Eraser</label>
+
+        <input type="radio" id="clear-mode" name="draw-mode" value="clear">
+        <label for="clear-mode">Clear</label>
+    </div>
+
+    <!-- Color Palette Section -->
+    <!-- Mini color grid where users can click to select their drawing color -->
+    <div id="color-palette-container">
+        <label>Select Color:</label>
+        <div id="color-palette">
+            <div class="color-swatch" data-color="#FF0000" style="background-color: #FF0000;" title="Red"></div>
+            <div class="color-swatch" data-color="#0000FF" style="background-color: #0000FF;" title="Blue"></div>
+            <div class="color-swatch" data-color="#00AA00" style="background-color: #00AA00;" title="Green"></div>
+            <div class="color-swatch" data-color="#FFFF00" style="background-color: #FFFF00;" title="Yellow"></div>
+            <div class="color-swatch" data-color="#FF00FF" style="background-color: #FF00FF;" title="Magenta"></div>
+            <div class="color-swatch" data-color="#00FFFF" style="background-color: #00FFFF;" title="Cyan"></div>
+            <div class="color-swatch" data-color="#FFA500" style="background-color: #FFA500;" title="Orange"></div>
+            <div class="color-swatch" data-color="#FFC0CB" style="background-color: #FFC0CB;" title="Pink"></div>
+            <div class="color-swatch" data-color="#000000" style="background-color: #000000;" title="Black"></div>
+            <div class="color-swatch" data-color="#FFFFFF" style="background-color: #FFFFFF; border: 1px solid #ccc;" title="White"></div>
+        </div>
+    </div>
+
+    <!-- Main Grid Container -->
+    <!-- This is where the grid squares will be created by JavaScript -->
+    <div id="container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
